@@ -1,2 +1,5 @@
 aidb.sqlite
 response_*.json
+config.json
+bin/
+obj/
