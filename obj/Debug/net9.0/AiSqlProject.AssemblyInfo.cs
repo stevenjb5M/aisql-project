@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AiSqlProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+abd35a2212d835d78342d4da74084613d878fb63")]
 [assembly: System.Reflection.AssemblyProductAttribute("AiSqlProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AiSqlProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -38,3 +38,4 @@
 /Users/stevenbrown/CS452/aisql project/obj/Debug/net9.0/AiSqlProject.pdb
 /Users/stevenbrown/CS452/aisql project/obj/Debug/net9.0/AiSqlProject.genruntimeconfig.cache
 /Users/stevenbrown/CS452/aisql project/obj/Debug/net9.0/ref/AiSqlProject.dll
+/Users/stevenbrown/CS452/aisql project/obj/Debug/net9.0/AiSqlProject.sourcelink.json
